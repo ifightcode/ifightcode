@@ -37,6 +37,7 @@
         <li>🚀 <b>Founder</b>, ChitraYantra Technologies</li>
         <li>📦 Shipped RoleReady, EvidenceHire &amp; BharatAffairs</li>
         <li>📍 Kolkata, India · remote-first</li>
+        <li>🔗 <a href="https://www.linkedin.com/in/ifightcode/"><b>linkedin.com/in/ifightcode</b></a></li>
       </ul>
     </td>
   </tr>
@@ -48,6 +49,9 @@
   <br />
   <a href="https://www.upwork.com/freelancers/ifightcode">
     <img src="https://img.shields.io/badge/Upwork-Top%20Rated-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated" />
+  </a>
+  <a href="https://www.linkedin.com/in/ifightcode/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <img src="https://img.shields.io/badge/Job%20Success-100%25-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="100% Job Success" />
   <img src="https://img.shields.io/badge/Projects-500%2B-0B1020?style=for-the-badge" alt="500+ projects" />
@@ -202,12 +206,12 @@ an LLM bill with smarter routing.
 
 ---
 
-## Selected Open Source
+## Selected Work
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ifightcode/Sahakar">Sahakar</a></h3>
+      <h3>Sahakar</h3>
       <p><b>Multi-tenant co-operative SaaS</b></p>
       <p>
         Membership, KYC, deposits, shares, loans, PACS/GST trading, double-entry GL,
@@ -217,7 +221,7 @@ an LLM bill with smarter routing.
       <p><code>PostgreSQL</code> <code>Kotlin</code> <code>Compose Desktop</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ifightcode/RecruitmentAssist">RecruitmentAssist</a></h3>
+      <h3>RecruitmentAssist</h3>
       <p><b>AI recruitment, KYC &amp; live spoken interviews</b></p>
       <p>
         Field recruitment and candidate-verification platform with OCR scoring, board
@@ -228,7 +232,7 @@ an LLM bill with smarter routing.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ifightcode/MedicineAssist">MedicineAssist</a></h3>
+      <h3>MedicineAssist</h3>
       <p><b>Offline-first pharmacy operations</b></p>
       <p>
         Bilingual pharmacy POS covering inventory, dues, profit reporting, and multi-staff
@@ -237,7 +241,7 @@ an LLM bill with smarter routing.
       <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Supabase</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ifightcode/SocialAutoPoster">SocialAutoPoster (Relay)</a></h3>
+      <h3>SocialAutoPoster (Relay)</h3>
       <p><b>Multi-tenant social publishing SaaS</b></p>
       <p>
         Scheduled publishing for Facebook, Instagram, Threads, LinkedIn, YouTube, and
@@ -248,7 +252,7 @@ an LLM bill with smarter routing.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ifightcode/LLMRouter">LLMRouter</a></h3>
+      <h3>LLMRouter</h3>
       <p><b>Provider-neutral LLM gateway</b></p>
       <p>
         One endpoint in front of multiple providers, exposing Anthropic Messages and
@@ -258,7 +262,7 @@ an LLM bill with smarter routing.
       <p><code>TypeScript</code> <code>Cloudflare Workers</code> <code>Reliability</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ifightcode/VidiMitra">VidiMitra</a></h3>
+      <h3>VidiMitra</h3>
       <p><b>Indian criminal-law research platform</b></p>
       <p>
         Temporal-law-aware research across BNS/BNSS/BSA and IPC/CrPC/Evidence Act around
@@ -270,7 +274,11 @@ an LLM bill with smarter routing.
 </table>
 
 <p align="center">
-  <a href="https://github.com/ifightcode?tab=repositories"><b>Explore all repositories →</b></a>
+  <a href="https://github.com/ifightcode?tab=repositories"><b>Explore public repositories →</b></a>
+</p>
+
+<p align="center">
+  <sub>Most production repositories are private. Happy to walk through the architecture and code on a call — <a href="https://www.linkedin.com/in/ifightcode/">get in touch on LinkedIn</a>.</sub>
 </p>
 
 ---
@@ -490,7 +498,7 @@ secrets, and a README the next engineer can follow.
 
 <details>
   <summary><b>Where can I see more work?</b></summary>
-  <p>The <a href="https://github.com/ifightcode?tab=repositories">repositories tab</a> has the public builds. Client work under NDA is available as a walkthrough on request.</p>
+  <p>Most production repositories are private. The <a href="https://github.com/ifightcode?tab=repositories">repositories tab</a> has the public builds, and I can walk through private architecture and code on request.</p>
 </details>
 
 ---
