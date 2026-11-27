@@ -31,7 +31,7 @@
     <td width="40%" valign="top">
       <ul>
         <li>🏆 <b>Upwork Top Rated</b> — 100% Job Success</li>
-        <li>💼 <b>165 contracts</b> delivered on Upwork</li>
+        <li>💼 <b>500+ projects</b> delivered · 150+ on Upwork</li>
         <li>⏱️ <b>2,300+ hours</b> delivered on Upwork</li>
         <li>🎓 <b>M.Sc. CS (ML &amp; AI)</b> — IIT Guwahati</li>
         <li>🚀 <b>Founder</b>, ChitraYantra Technologies</li>
@@ -50,7 +50,7 @@
     <img src="https://img.shields.io/badge/Upwork-Top%20Rated-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated" />
   </a>
   <img src="https://img.shields.io/badge/Job%20Success-100%25-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="100% Job Success" />
-  <img src="https://img.shields.io/badge/Contracts-165-0B1020?style=for-the-badge" alt="165 contracts" />
+  <img src="https://img.shields.io/badge/Projects-500%2B-0B1020?style=for-the-badge" alt="500+ projects" />
   <img src="https://img.shields.io/badge/IIT%20Guwahati-M.Sc.%20ML%20%26%20AI-8B5CF6?style=for-the-badge" alt="IIT Guwahati" />
   <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%7C%20Full--Stack%20%7C%20Cloud-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Focus" />
 </div>
@@ -67,7 +67,8 @@ Postgres, Supabase, DuckDB, or Cloudflare D1 where the data lives.
 
 I am founder at ChitraYantra Technologies, where we have shipped RoleReady,
 EvidenceHire, and BharatAffairs. Before that I ran technical delivery for a Kolkata
-software firm, and I have delivered 165 Upwork contracts with a 100% job-success score. I am equally comfortable scoping a
+software firm, and I have delivered 500+ projects overall and 150+ Upwork contracts,
+with a 100% job-success score. I am equally comfortable scoping a
 product with a founder, debugging a Kotlin app on a low-end Android device, or reducing
 an LLM bill with smarter routing.
 
