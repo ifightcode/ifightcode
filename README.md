@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=210&section=header&text=TANMOY%20SADHUKHAN&fontSize=50&fontColor=22D3EE&desc=AI-First%20Product%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Full-Stack%20%C2%B7%20Cloud&descAlignY=64&descAlign=50" width="100%" alt="Tanmoy Sadhukhan — AI-First Product Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=210&section=header&text=TANMOY%20SADHUKHAN&fontSize=48&fontColor=22D3EE&fontAlignY=38&desc=AI-First%20Product%20Engineer%20%C2%B7%20Agents%20%C2%B7%20Full-Stack%20%C2%B7%20Cloud&descAlignY=62&descAlign=50" width="100%" alt="Tanmoy Sadhukhan — AI-First Product Engineer" />
 </div>
 
 <br />
@@ -50,7 +50,7 @@
   <img src="https://img.shields.io/badge/Job%20Success-100%25-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="100% Job Success" />
   <img src="https://img.shields.io/badge/Projects-500%2B-0B1020?style=for-the-badge" alt="500+ projects" />
   <img src="https://img.shields.io/badge/IIT%20Guwahati-M.Sc.%20ML%20%26%20AI-8B5CF6?style=for-the-badge" alt="IIT Guwahati" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%7C%20Full--Stack%20%7C%20Cloud-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%C2%B7%20Full--Stack%20%C2%B7%20Cloud-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Focus" />
 </div>
 
 <br />
@@ -113,21 +113,21 @@ low-end Android device, or cutting an LLM bill with smarter routing.
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td width="300" valign="top">
       <b>AI &amp; Automation</b><br/>
       • Agent orchestration<br/>
       • RAG &amp; knowledge bases<br/>
       • Workflow automation<br/>
       • LLM gateways
     </td>
-    <td width="33%" valign="top">
+    <td width="300" valign="top">
       <b>Hiring &amp; EdTech</b><br/>
       • AI interviews<br/>
       • Candidate verification<br/>
       • Admission systems<br/>
       • Learning platforms
     </td>
-    <td width="33%" valign="top">
+    <td width="300" valign="top">
       <b>Healthcare &amp; Pharma</b><br/>
       • Pharmacy POS<br/>
       • Clinical capture<br/>
@@ -136,21 +136,21 @@ low-end Android device, or cutting an LLM bill with smarter routing.
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
+    <td width="300" valign="top">
       <b>Legal &amp; Civic</b><br/>
       • Case-law research<br/>
       • Citation briefs<br/>
       • Document digitisation<br/>
       • Public-service portals
     </td>
-    <td width="33%" valign="top">
+    <td width="300" valign="top">
       <b>Co-operative &amp; Fintech</b><br/>
       • Co-operative SaaS<br/>
       • Membership &amp; KYC<br/>
       • Deposits &amp; loans<br/>
       • Statutory reporting
     </td>
-    <td width="33%" valign="top">
+    <td width="300" valign="top">
       <b>Media &amp; Gaming</b><br/>
       • News platforms<br/>
       • Social publishing<br/>
@@ -283,7 +283,7 @@ low-end Android device, or cutting an LLM bill with smarter routing.
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Rust-24292F?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="GDScript" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
@@ -291,10 +291,10 @@ low-end Android device, or cutting an LLM bill with smarter routing.
 <p align="center">
   <b>Frontend &amp; Backend</b><br/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Next.js-24292F?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
@@ -314,15 +314,15 @@ low-end Android device, or cutting an LLM bill with smarter routing.
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
+  <img src="https://img.shields.io/badge/Vercel-24292F?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Railway-24292F?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 <p align="center">
   <b>AI</b><br/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMi4yODIgOS44MjFhNS45ODUgNS45ODUgMCAwIDAtLjUxNi00LjkxIDYuMDQ2IDYuMDQ2IDAgMCAwLTYuNTEtMi45QTYuMDY1IDYuMDY1IDAgMCAwIDQuOTgxIDQuMThhNS45ODUgNS45ODUgMCAwIDAtMy45OTggMi45IDYuMDQ2IDYuMDQ2IDAgMCAwIC43NDMgNy4wOTcgNS45OCA1Ljk4IDAgMCAwIC41MSA0LjkxMSA2LjA1MSA2LjA1MSAwIDAgMCA2LjUxNSAyLjlBNS45ODUgNS45ODUgMCAwIDAgMTMuMjYgMjRhNi4wNTYgNi4wNTYgMCAwIDAgNS43NzItNC4yMDYgNS45OSA1Ljk5IDAgMCAwIDMuOTk3LTIuOSA2LjA1NiA2LjA1NiAwIDAgMC0uNzQ3LTcuMDczek0xMy4yNiAyMi40M2E0LjQ3NiA0LjQ3NiAwIDAgMS0yLjg3Ni0xLjA0bC4xNDEtLjA4MSA0Ljc3OS0yLjc1OGEuNzk1Ljc5NSAwIDAgMCAuMzkyLS42ODF2LTYuNzM3bDIuMDIgMS4xNjhhLjA3MS4wNzEgMCAwIDEgLjAzOC4wNTJ2NS41ODNhNC41MDQgNC41MDQgMCAwIDEtNC40OTQgNC40OTR6TTMuNiAxOC4zMDRhNC40NyA0LjQ3IDAgMCAxLS41MzUtMy4wMTRsLjE0Mi4wODUgNC43ODMgMi43NTlhLjc3MS43NzEgMCAwIDAgLjc4IDBsNS44NDMtMy4zNjl2Mi4zMzJhLjA4LjA4IDAgMCAxLS4wMzMuMDYyTDkuNzQgMTkuOTVhNC41IDQuNSAwIDAgMS02LjE0LTEuNjQ2ek0yLjM0IDcuODk2YTQuNDg1IDQuNDg1IDAgMCAxIDIuMzY2LTEuOTczVjExLjZhLjc2Ni43NjYgMCAwIDAgLjM4OC42NzZsNS44MTUgMy4zNTUtMi4wMiAxLjE2OGEuMDc2LjA3NiAwIDAgMS0uMDcxIDBsLTQuODMtMi43ODZBNC41MDQgNC41MDQgMCAwIDEgMi4zNCA3Ljg3MnptMTYuNTk3IDMuODU1bC01LjgzMy0zLjM4N0wxNS4xMTkgNy4yYS4wNzYuMDc2IDAgMCAxIC4wNzEgMGw0LjgzIDIuNzkxYTQuNDk0IDQuNDk0IDAgMCAxLS42NzYgOC4xMDV2LTUuNjc4YS43OS43OSAwIDAgMC0uNDA3LS42Njd6bTIuMDEtMy4wMjNsLS4xNDEtLjA4NS00Ljc3NC0yLjc4MmEuNzc2Ljc3NiAwIDAgMC0uNzg1IDBMOS40MDkgOS4yM1Y2Ljg5N2EuMDY2LjA2NiAwIDAgMSAuMDI4LS4wNjFsNC44My0yLjc4N2E0LjUgNC41IDAgMCAxIDYuNjggNC42NnptLTEyLjY0IDQuMTM1bC0yLjAyLTEuMTY0YS4wOC4wOCAwIDAgMS0uMDM4LS4wNTdWNi4wNzVhNC41IDQuNSAwIDAgMSA3LjM3NS0zLjQ1M2wtLjE0Mi4wOEw4LjcwNCA1LjQ2YS43OTUuNzk1IDAgMCAwLS4zOTMuNjgxem0xLjA5Ny0yLjM2NWwyLjYwMi0xLjUgMi42MDcgMS41djIuOTk5bC0yLjU5NyAxLjUtMi42MDctMS41eiIvPjwvc3ZnPg%3D%3D" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/Anthropic-24292F?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
@@ -384,22 +384,22 @@ low-end Android device, or cutting an LLM bill with smarter routing.
         </thead>
         <tbody>
           <tr>
-            <td><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" height="16" alt="IBM" /></td>
+            <td><img src="https://img.shields.io/badge/IBM-054ADA?style=flat-square" alt="IBM" /></td>
             <td>Artificial Intelligence Fundamentals</td>
             <td>Apr 2025</td>
           </tr>
           <tr>
-            <td><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" height="16" alt="IBM" /></td>
+            <td><img src="https://img.shields.io/badge/IBM-054ADA?style=flat-square" alt="IBM" /></td>
             <td>Deep Learning using TensorFlow</td>
             <td>Mar 2025</td>
           </tr>
           <tr>
-            <td><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" height="16" alt="IBM" /></td>
+            <td><img src="https://img.shields.io/badge/IBM-054ADA?style=flat-square" alt="IBM" /></td>
             <td>Python for Data Science</td>
             <td>Mar 2025</td>
           </tr>
           <tr>
-            <td><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" height="16" alt="IBM" /></td>
+            <td><img src="https://img.shields.io/badge/IBM-054ADA?style=flat-square" alt="IBM" /></td>
             <td>Data Analysis Using Python</td>
             <td>Feb 2025</td>
           </tr>
@@ -417,16 +417,16 @@ low-end Android device, or cutting an LLM bill with smarter routing.
 
 <table width="100%">
   <tr>
-    <td width="25%" valign="top"><b>43</b> · Committed to Quality</td>
-    <td width="25%" valign="top"><b>31</b> · Reliable</td>
-    <td width="25%" valign="top"><b>26</b> · Collaborative</td>
-    <td width="25%" valign="top"><b>23</b> · Clear Communicator</td>
+    <td width="230" valign="top"><b>43</b> · Committed to Quality</td>
+    <td width="230" valign="top"><b>31</b> · Reliable</td>
+    <td width="230" valign="top"><b>26</b> · Collaborative</td>
+    <td width="230" valign="top"><b>23</b> · Clear Communicator</td>
   </tr>
   <tr>
-    <td valign="top"><b>17</b> · Solution Oriented</td>
-    <td valign="top"><b>11</b> · Professional</td>
-    <td valign="top"><b>8</b> · Accountable for Outcomes</td>
-    <td valign="top"><b>2</b> · Detail Oriented</td>
+    <td width="230" valign="top"><b>17</b> · Solution Oriented</td>
+    <td width="230" valign="top"><b>11</b> · Professional</td>
+    <td width="230" valign="top"><b>8</b> · Accountable for Outcomes</td>
+    <td width="230" valign="top"><b>2</b> · Detail Oriented</td>
   </tr>
 </table>
 
@@ -511,7 +511,7 @@ secrets, and a README the next engineer can follow.
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=ifightcode&background=0B1020&border=22D3EE&stroke=22D3EE&ring=8B5CF6&fire=8B5CF6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22D3EE&sideLabels=ffffff&dates=8b949e&hide_border=false" height="165" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ifightcode&layout=compact&hide=jupyter%20notebook&bg_color=0B1020&border_color=22D3EE&title_color=22D3EE&text_color=ffffff&hide_border=false" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ifightcode&hide=jupyter%20notebook&bg_color=0B1020&border_color=22D3EE&title_color=22D3EE&text_color=ffffff&hide_border=false" height="165" alt="Top Languages" />
 </div>
 
 <br />
