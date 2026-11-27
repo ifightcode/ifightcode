@@ -31,7 +31,7 @@
     <td width="40%" valign="top">
       <ul>
         <li>🏆 <b>Upwork Top Rated</b> — 100% Job Success</li>
-        <li>💼 <b>$100K+ earned</b> across 165 contracts</li>
+        <li>💼 <b>165 contracts</b> delivered on Upwork</li>
         <li>⏱️ <b>2,300+ hours</b> delivered on Upwork</li>
         <li>🎓 <b>M.Sc. CS (ML &amp; AI)</b> — IIT Guwahati</li>
         <li>🚀 <b>Founder</b>, ChitraYantra Technologies</li>
@@ -50,7 +50,7 @@
     <img src="https://img.shields.io/badge/Upwork-Top%20Rated-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated" />
   </a>
   <img src="https://img.shields.io/badge/Job%20Success-100%25-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="100% Job Success" />
-  <img src="https://img.shields.io/badge/Earned-%24100K%2B-0B1020?style=for-the-badge" alt="$100K+ earned" />
+  <img src="https://img.shields.io/badge/Contracts-165-0B1020?style=for-the-badge" alt="165 contracts" />
   <img src="https://img.shields.io/badge/IIT%20Guwahati-M.Sc.%20ML%20%26%20AI-8B5CF6?style=for-the-badge" alt="IIT Guwahati" />
   <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%7C%20Full--Stack%20%7C%20Cloud-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Focus" />
 </div>
